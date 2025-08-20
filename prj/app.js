@@ -146,7 +146,16 @@ async function main1() {
 //#endregion
 
 
+async function schedule() {
+    console.log(`🔍 Sync started at ${new Date().toISOString()}`);
+    await main();
+    console.log(`✅ Sync completed at ${new Date().toISOString()}`);
+}
 
 
 
-main();
+
+
+// main();
+schedule();
+setInterval(schedule, 24 * 60 * 60 * 1000);
