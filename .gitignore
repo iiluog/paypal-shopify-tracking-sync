@@ -2,7 +2,7 @@
 
 flow.txt
 
-prj/node_modules
+node_modules
 
 prj/test.js
 prj/testShopify.js
