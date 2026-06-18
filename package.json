@@ -1,15 +1,21 @@
 {
-  "name": "spp_2",
+  "name": "paypal-shopify-tracking-sync",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Automatically sync Shopify order tracking numbers to PayPal transactions for Seller Protection.",
+  "main": "prj/app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node prj/app.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "paypal",
+    "shopify",
+    "tracking",
+    "ecommerce",
+    "integration",
+    "fulfillment"
+  ],
+  "author": "Giulio Moschini",
+  "license": "MIT",
   "type": "commonjs",
   "dependencies": {
     "@paypal/paypal-server-sdk": "^1.1.0",

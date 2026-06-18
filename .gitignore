@@ -1,8 +1,10 @@
+# Environment
 .env
 
-flow.txt
-
+# Dependencies
 node_modules
 
+# Scratch / local files
+flow.txt
 prj/test.js
 prj/testShopify.js
